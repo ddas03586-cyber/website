@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HomeFix - Professional Home Services</title>
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            500: '#3b82f6',
+                            600: '#2563eb',
+                            900: '#1e3a8a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Smooth Scrolling */
+        html { scroll-behavior: smooth; }
+        
+        /* Mobile Menu Animation */
+        .mobile-menu { transition: all 0.3s ease-in-out; }
+    </style>
+</head>
+<body class="font-sans text-gray-800 bg-gray-50">
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md fixed w-full z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <a href="#" class="flex items-center gap-2">
+                        <i class="fa-solid fa-toolbox text-brand-600 text-2xl"></i>
+                        <span class="font-bold text-xl tracking-tight text-gray-900">HomeFix</span>
+                    </a>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#services" class="text-gray-600 hover:text-brand-600 transition">Services</a>
+                    <a href="#how-it-works" class="text-gray-600 hover:text-brand-600 transition">How it Works</a>
+                    <a href="#booking" class="bg-brand-600 text-white px-5 py-2 rounded-full font-medium hover:bg-brand-900 transition shadow-lg shadow-brand-500/30">
+                        Book Now
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-600 hover:text-brand-600 focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 absolute w-full">
+            <div class="flex flex-col p-4 space-y-4">
+                <a href="#services" class="block text-gray-600 hover:text-brand-600">Services</a>
+                <a href="#how-it-works" class="block text-gray-600 hover:text-brand-600">How it Works</a>
+                <a href="#booking" class="block text-brand-600 font-bold">Book Appointment</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-24 pb-12 md:pt-32 md:pb-24 bg-gradient-to-br from-brand-50 to-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col-reverse md:flex-row items-center">
+            <div class="w-full md:w-1/2 mt-8 md:mt-0">
+                <div class="relative">
+                    <!-- Decorative Circle -->
+                    <div class="absolute -top-10 -left-10 w-32 h-32 bg-brand-100 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob"></div>
+                    <div class="absolute -bottom-10 -right-10 w-32 h-32 bg-purple-100 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob animation-delay-2000"></div>
+                    
+                    <h1 class="text-4xl md:text-6xl font-bold text-gray-900 leading-tight mb-6 relative z-10">
+                        Reliable Home Services <span class="text-brand-600">On Demand</span>
+                    </h1>
+                    <p class="text-lg text-gray-600 mb-8 relative z-10">
+                        Expert electricians, plumbers, and cleaners ready to solve your home problems. Book in minutes, done in hours.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 relative z-10">
+                        <a href="https://wa.me/917638031670?text=Hello%20I%20want%20to%20book%20home%20service"
+target="_blank"
+class="bg-brand-600 text-white px-8 py-3 rounded-lg font-semibold">
+Book a Pro
+</a>
+                        <a href="#services" class="bg-white text-brand-600 border border-brand-200 px-8 py-3 rounded-lg font-semibold hover:bg-brand-50 transition text-center">
+                            View Services
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="w-full md:w-1/2 flex justify-center">
+                <!-- Placeholder for Hero Image -->
+                <img src="https://images.unsplash.com/photo-1581578731117-104f2a41272c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Technician working" class="rounded-2xl shadow-2xl w-full max-w-md object-cover h-80 md:h-96">
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900">Our Services</h2>
+                <p class="mt-4 text-gray-600">Professional solutions for every corner of your home.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Electrician -->
+                <div class="bg-gray-50 p-8 rounded-xl shadow-sm hover:shadow-xl transition duration-300 border border-gray-100 group">
+                    <div class="w-14 h-14 bg-yellow-100 rounded-lg flex items-center justify-center mb-6 group-hover:scale-110 transition">
+                        <i class="fa-solid fa-bolt text-yellow-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Electrician</h3>
+                    <p class="text-gray-600 mb-4">Wiring, repairs, fuse box issues, and installation of fixtures. Safety certified experts.</p>
+                    <a href="#booking" class="text-brand-600 font-semibold hover:text-brand-800">Book Electrician &rarr;</a>
+                </div>
+
+                <!-- Plumber -->
+                <div class="bg-gray-50 p-8 rounded-xl shadow-sm hover:shadow-xl transition duration-300 border border-gray-100 group">
+                    <div class="w-14 h-14 bg-blue-100 rounded-lg flex items-center justify-center mb-6 group-hover:scale-110 transition">
+                        <i class="fa-solid fa-faucet text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Plumbing</h3>
+                    <p class="text-gray-600 mb-4">Leak detection, pipe fitting, drain cleaning, and water heater installation.</p>
+                    <a href="#booking" class="text-brand-600 font-semibold hover:text-brand-800">Book Plumber &rarr;</a>
+                </div>
+
+                <!-- Cleaning -->
+                <div class="bg-gray-50 p-8 rounded-xl shadow-sm hover:shadow-xl transition duration-300 border border-gray-100 group">
+                    <div class="w-14 h-14 bg-green-100 rounded-lg flex items-center justify-center mb-6 group-hover:scale-110 transition">
+                        <i class="fa-solid fa-broom text-green-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Home Cleaning</h3>
+                    <p class="text-gray-600 mb-4">Deep cleaning, regular maintenance, move-in/move-out cleaning services.</p>
+                    <a href="#booking" class="text-brand-600 font-semibold hover:text-brand-800">Book Cleaner &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Form Section -->
+    <section id="booking" class="py-16 bg-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                
+                <!-- Form Info -->
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4">Book Your Service</h2>
+                    <p class="text-gray-400 mb-8 text-lg">Fill out the form and we will send a verified professional to your doorstep within your chosen time slot.</p>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 rounded-full bg-brand-600 flex items-center justify-center"><i class="fa-solid fa-check"></i></div>
+                            <span>100% Satisfaction Guarantee</span>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 rounded-full bg-brand-600 flex items-center justify-center"><i class="fa-solid fa-shield-halved"></i></div>
+                            <span>Insured & Vetted Pros</span>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 rounded-full bg-brand-600 flex items-center justify-center"><i class="fa-solid fa-clock"></i></div>
+                            <span>Same-Day Availability</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- The Form -->
+                <div class="bg-white text-gray-800 rounded-2xl p-8 shadow-2xl">
+                    <form id="serviceForm" class="space-y-6">
+                        <!-- Service Selection -->
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Select Service</label>
+                            <div class="relative">
+                                <select id="serviceType" class="w-full p-3 border border-gray-300 rounded-lg appearance-none bg-white focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none" required>
+                                    <option value="" disabled selected>Choose a service...</option>
+                                    <option value="electrician">Electrician</option>
+                                    <option value="plumber">Plumber</option>
+                                    <option value="cleaning">Home Cleaning</option>
+                                </select>
+                                <div class="absolute right-3 top-3.5 pointer-events-none text-gray-500">
+                                    <i class="fa-solid fa-chevron-down"></i>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Name & Phone -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Full Name</label>
+                                <input type="text" placeholder="John Doe" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand-500 outline-none" required>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Phone Number</label>
+                                <input type="tel" placeholder="(555) 123-4567" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand-500 outline-none" required>
+                            </div>
+                        </div>
+
+                        <!-- Date & Time -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Preferred Date</label>
+                                <input type="date" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand-500 outline-none" required>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Preferred Time</label>
+                                <input type="time" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand-500 outline-none" required>
+                            </div>
+                        </div>
+
+                        <!-- Address -->
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700
